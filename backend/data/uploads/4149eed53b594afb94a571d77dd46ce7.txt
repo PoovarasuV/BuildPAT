@@ -1,0 +1,4 @@
+QA BOQ DOCUMENT
+Item: Cement 500 bags @ ₹400 = ₹2,00,000
+Item: Steel 5000 kg @ ₹70 = ₹3,50,000
+Total: ₹7,50,000

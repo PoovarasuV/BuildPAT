@@ -1,0 +1,12 @@
+QA CONTRACTOR INVOICE
+Invoice No: QA-INV-001
+Date: 2026-12-20
+Supplier: QA Constructions
+GSTIN: 33QAAXXXXX1Z5
+Slab work - first floor: 1 lot @ ₹50,000.00
+Total Invoice Amount: ₹50,000.00
+Payment due: 2027-01-20
+
+--- BOQ SECTION (unrelated) ---
+QA BOQ Reference
+Total BOQ value: ₹9,70,000.00
