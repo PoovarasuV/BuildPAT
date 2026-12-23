@@ -10,13 +10,9 @@ Construction involves complex budgets, Bills of Quantities, materials, schedules
 
 BuildPAT brings these essential activities into one intelligent workspace, combining structured construction management tools with an AI assistant that understands project-specific information.
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/02-overview\.png" alt="BuildPAT Overview Dashboard" width="100%">
-\</p>
+\<p align="center">   \<img src="docs/screenshots/02-overview\.png" alt="BuildPAT Overview Dashboard" width="100%"> \</p>
 
-\<p align="center">
-&#x20; \<strong>One platform. Better construction decisions.\</strong>
-\</p>
+\<p align="center">   \<strong>One platform. Better construction decisions.\</strong> \</p>
 
 \<p align="center">
 &#x20; \<em>Your Construction. Your Control. Your Companion.\</em>
@@ -48,7 +44,13 @@ Explore the BuildPAT application and its major modules.
 
 ### AI Construction Assistant
 
-\<p align="center">   \<img src="docs/screenshots/03-ask-buildpat.png" alt="Ask BuildPAT AI Assistant" width="100%">   \<br>   \<strong>Ask BuildPAT\</strong>   \<br>   An AI-powered conversational interface for project-related questions and construction assistance. \</p>
+\<p align="center">
+&#x20; \<img src="docs/screenshots/03-ask-buildpat.png" alt="Ask BuildPAT AI Assistant" width="100%">
+&#x20; \<br>
+&#x20; \<strong>Ask BuildPAT\</strong>
+&#x20; \<br>
+&#x20; An AI-powered conversational interface for project-related questions and construction assistance.
+\</p>
 
 ### Cost Guardian
 
@@ -124,7 +126,7 @@ Explore the BuildPAT application and its major modules.
 &#x20; Organize construction documents and extract information from supported invoices.
 \</p>
 
-### Project Decisions and Team Access
+### Project Decisions
 
 \<p align="center">
 &#x20; \<img src="docs/screenshots/12-project-decisions.png" alt="Project Decisions" width="100%">
@@ -133,6 +135,8 @@ Explore the BuildPAT application and its major modules.
 &#x20; \<br>
 &#x20; Maintain a centralized history of important construction decisions.
 \</p>
+
+### Team Access
 
 \<p align="center">
 &#x20; \<img src="docs/screenshots/13-team-access.png" alt="Team Access" width="100%">
@@ -396,10 +400,10 @@ Make sure the backend configuration points to your local Ollama instance.
 
 ### 4. Frontend Setup
 
-Open another terminal and navigate to the frontend directory from the project root:
+Open another terminal and navigate to the project root, then enter the frontend directory:
 
 ```bash
-cd BuildPAT/frontend
+cd ~/Desktop/BuildPAT_Full/frontend
 ```
 
 Install frontend dependencies:
