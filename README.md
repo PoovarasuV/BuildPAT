@@ -10,13 +10,7 @@ Construction involves complex budgets, Bills of Quantities, materials, schedules
 
 BuildPAT brings these essential activities into one intelligent workspace, combining structured construction management tools with an AI assistant that understands project-specific information.
 
-\<p align="center">   \<img src="docs/screenshots/02-overview\.png" alt="BuildPAT Overview Dashboard" width="100%"> \</p>
-
-\<p align="center">   \<strong>One platform. Better construction decisions.\</strong> \</p>
-
-\<p align="center">
-&#x20; \<em>Your Construction. Your Control. Your Companion.\</em>
-\</p>
+![BuildPAT Overview Dashboard](docs/screenshots/02-overview.png)
 
 ---
 
@@ -26,127 +20,46 @@ Explore the BuildPAT application and its major modules.
 
 ### Authentication and Dashboard
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/01-sign-in.png" alt="BuildPAT Sign In" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Secure Sign In\</strong>
-&#x20; \<br>
-&#x20; User authentication and access to the construction workspace.
-\</p>
+## Application Screenshots
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/02-overview\.png" alt="BuildPAT Overview Dashboard" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Project Overview\</strong>
-&#x20; \<br>
-&#x20; A centralized overview of construction project information and progress.
-\</p>
+### Sign In
+![BuildPAT Sign In](docs/screenshots/01-sign-in.png)
 
-### AI Construction Assistant
+### Project Overview
+![BuildPAT Overview Dashboard](docs/screenshots/02-overview.png)
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/03-ask-buildpat.png" alt="Ask BuildPAT AI Assistant" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Ask BuildPAT\</strong>
-&#x20; \<br>
-&#x20; An AI-powered conversational interface for project-related questions and construction assistance.
-\</p>
+### Ask BuildPAT
+![Ask BuildPAT AI Assistant](docs/screenshots/03-ask-buildpat.png)
 
 ### Cost Guardian
+![Cost Guardian](docs/screenshots/04-cost-guardian.png)
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/04-cost-guardian.png" alt="Cost Guardian Dashboard" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Cost Guardian — Financial Overview\</strong>
-&#x20; \<br>
-&#x20; Monitor construction budgets, expenses, and financial information.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/05-boq-verification-expense-ledger.png" alt="BOQ Verification and Expense Ledger" width="100%">
-&#x20; \<br>
-&#x20; \<strong>BOQ Verification and Expense Ledger\</strong>
-&#x20; \<br>
-&#x20; Review BOQ information, verify financial records, and maintain an organized expense ledger.
-\</p>
+### BOQ Verification and Expense Ledger
+![BOQ Verification and Expense Ledger](docs/screenshots/05-boq-verification-expense-ledger.png)
 
 ### Time Guardian
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/06-time-guardian.png" alt="Time Guardian Schedule" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Time Guardian\</strong>
-&#x20; \<br>
-&#x20; Manage construction milestones and monitor project scheduling and progress.
-\</p>
+![Time Guardian](docs/screenshots/06-time-guardian.png)
 
 ### Material Intelligence
+![Material Intelligence](docs/screenshots/07-material-intelligence.png)
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/07-material-intelligence.png" alt="Material Intelligence Dashboard" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Material Intelligence\</strong>
-&#x20; \<br>
-&#x20; Organize construction materials and monitor available stock.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/08-material-stock-movements.png" alt="Material Stock Movement and History" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Material Stock Movements and History\</strong>
-&#x20; \<br>
-&#x20; Record material receipts and consumption while maintaining a history of stock transactions.
-\</p>
+### Material Stock Movements and History
+![Material Stock Movements and History](docs/screenshots/08-material-stock-movements.png)
 
 ### Quality Guardian
+![Quality Guardian](docs/screenshots/09-quality-guardian.png)
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/09-quality-guardian.png" alt="Quality Guardian" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Quality Guardian\</strong>
-&#x20; \<br>
-&#x20; Organize construction quality information and site-related records.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/10-site-photos-observations.png" alt="Site Photos and Observations" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Site Photos and Observations\</strong>
-&#x20; \<br>
-&#x20; Maintain visual site records and document construction observations.
-\</p>
+### Site Photos and Observations
+![Site Photos and Observations](docs/screenshots/10-site-photos-observations.png)
 
 ### Document Intelligence
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/11-document-intelligence.png" alt="Document Intelligence" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Document Intelligence\</strong>
-&#x20; \<br>
-&#x20; Organize construction documents and extract information from supported invoices.
-\</p>
+![Document Intelligence](docs/screenshots/11-document-intelligence.png)
 
 ### Project Decisions
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/12-project-decisions.png" alt="Project Decisions" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Project Decisions\</strong>
-&#x20; \<br>
-&#x20; Maintain a centralized history of important construction decisions.
-\</p>
+![Project Decisions](docs/screenshots/12-project-decisions.png)
 
 ### Team Access
-
-\<p align="center">
-&#x20; \<img src="docs/screenshots/13-team-access.png" alt="Team Access" width="100%">
-&#x20; \<br>
-&#x20; \<strong>Team Access\</strong>
-&#x20; \<br>
-&#x20; Manage project participants and role-based access to the construction workspace.
-\</p>
-
----
+![Team Access](docs/screenshots/13-team-access.png)
 
 ## Why BuildPAT?
 
